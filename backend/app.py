@@ -28,8 +28,8 @@ from elevenlabs import save
 @app.route('/uploadVideo', methods=['POST'])
 def uploadVideo():
     print("---------------------------------------------")
-    # api_key = "sk_d08d647cbb6485f209bfc3461f869eb4e57f1750dba1f361"
-    # # api_key = "sk_7e5b89695cddf2eb6550fe2d93fc9a670c1bb5fbad21dad0"
+    # api_key = ""
+    # # api_key = ""
     # client = ElevenLabs(
     # api_key=api_key, # Defaults to ELEVEN_API_KEY
     # )
